@@ -21,4 +21,5 @@ This Jupyter notebook is currently a starter file for Python practice. It contai
 - Jupyter Notebook or JupyterLab
 
 ## Example Output
-
+hello world
+5 is greater than 2
